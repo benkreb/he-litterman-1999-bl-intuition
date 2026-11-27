@@ -1,0 +1,33 @@
+{
+  "name": "he-litterman-1999-bl-intuition",
+  "version": "1.0.0",
+  "description": "He & Litterman (1999) the intuition behind Black-Litterman model portfolios: the posterior in precision form, the derivation step by step, and the portfolio split into view portfolios.",
+  "license": "MIT",
+  "author": "Berk Günberk",
+  "type": "module",
+  "private": false,
+  "engines": {
+    "node": ">=22.11.0"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "example:steps": "tsx examples/steps.ts",
+    "example:decomposition": "tsx examples/decomposition.ts",
+    "example:response": "tsx examples/response.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "@types/node": "22.20.0",
+    "eslint": "9.39.5",
+    "fast-check": "4.9.0",
+    "tsx": "4.23.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.65.0",
+    "vitest": "4.1.10"
+  }
+}
